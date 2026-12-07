@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "docker",
+  "upstream": {
+    "repository": "Decathlon/release-notes-generator-action",
+    "synced_tag": "v3.1.7",
+    "synced_commit": "6763e8c460981d99ad576a53981f22fd4d0abacf",
+    "archived": false
+  }
+}
